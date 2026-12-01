@@ -8,7 +8,7 @@ disable-model-invocation: true
 
 Sets one repo up for `issue-to-pr`, `work-queue`, `status-update` and the upstream engineering skills, then opens a single PR. Changes made outside the diff (tracker labels) are made directly and listed in the PR body. Never merge.
 
-This skill runs the process of `setup-matt-pocock-skills`, with i-ai defaults and the Linear template it lacks. That skill's folder is `../../engineering/setup-matt-pocock-skills/` from this skill's folder. Read its `SKILL.md` now; the steps below say which of its parts to use.
+This skill runs the process of `setup-matt-pocock-skills`, with i-ai defaults and the Linear template it lacks. That skill's folder is `../../engineering/setup-matt-pocock-skills/` from this skill's folder when installed as a plugin, and `setup-matt-pocock-skills/` beside this skill's folder when symlinked by `scripts/link-skills.sh`. Read its `SKILL.md` now; the steps below say which of its parts to use.
 
 ## 1. Explore
 
@@ -42,7 +42,7 @@ Then show the drafts that skill's "3. Confirm and edit" lists, plus `docs/agents
 Follow that skill's "4. Write", with these files in place of its seed choices:
 
 - **`docs/agents/issue-tracker.md`**:
-  - **Linear**: this skill's [issue-tracker-linear.md](./issue-tracker-linear.md). Replace `<TEAM_KEY>` and `<TEAM_NAME>`. With no narrowing, delete `<SCOPE_SENTENCE>`, `<SCOPE_CREATE>` and `<SCOPE_LIST>`. With a project, they become `` in project `<project>` ``, `` and `project: "<project>"` `` and `` and `project: "<project>"` ``; with a label, `` with issues labelled `<label>` ``, `` and `addLabels: ["<label>"]` `` and `` and `label: "<label>"` ``. Leave `<id>` and `<identifier>`: the skills fill those per issue.
+  - **Linear**: this skill's [issue-tracker-linear.md](./issue-tracker-linear.md). Replace `<TEAM_KEY>` and `<TEAM_NAME>`. With no narrowing, delete `<SCOPE_SENTENCE>`, `<SCOPE_CREATE>` and `<SCOPE_LIST>`. With a project, they become `` in project `<project>` ``, `` and `project: "<project>"` `` and `` and `project: "<project>"` ``; with a label, `` with issues labelled `<label>` ``, `` and `labels: ["<label>"]` `` and `` and `label: "<label>"` ``. Leave `<id>` and `<identifier>`: the skills fill those per issue.
   - **GitHub**: that skill's `issue-tracker-github.md`, with "PRs as a request surface" left at **no**, then this skill's [agent-work-github.md](./agent-work-github.md) appended after its "When a skill says" sections.
 - **`docs/agents/triage-labels.md`** and **`docs/agents/domain.md`**: that skill's seeds, defaults and single-context.
 - **`docs/agents/updates.md`**: this skill's [updates.md](./updates.md), with `<CHANNEL>` replaced by `#<channel>` or `none`.
