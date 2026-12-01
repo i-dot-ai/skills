@@ -1,0 +1,5 @@
+interface:
+  display_name: "Onboard Repo"
+  short_description: "Set a repo up for the i-ai agent skills"
+policy:
+  allow_implicit_invocation: false

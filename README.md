@@ -1,3 +1,5 @@
+> **i-ai fork.** This is i-ai's fork of Matt Pocock's skills, with extra skills for running Linear or GitHub tickets end to end. See [FORK.md](./FORK.md) to install it, and [skills/i-ai](./skills/i-ai/README.md) for what it adds. The rest of this README is upstream's.
+
 <p>
   <a href="https://www.aihero.dev/s/skills-newsletter">
     <picture>
