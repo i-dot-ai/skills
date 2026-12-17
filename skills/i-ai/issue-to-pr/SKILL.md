@@ -48,7 +48,7 @@ If any fails, stop and report which, changing nothing on the tracker. Otherwise 
 
 Read the code around the change before writing any. Call the Skill tool with `tdd` where the change has a testable seam. Choose the seams yourself from the acceptance criteria (this overrides `tdd`'s step of confirming them with the user), and list them in the PR body as judgement calls. Format and lint only the files you changed (the hooks do this on commit). Run single test files as you go, and the repo's default test run (what CI runs, with the environment its workflow sets and dummy values for its secrets) once before step 4; never tests that need live services or real credentials. If a test fails, run it on `origin/<default>`: a failure there too is pre-existing, so note it in the PR body and continue.
 
-Then **exercise** the change the way a user would reach it: run the CLI command, call the endpoint, render the page. For a config or docs change, observe its effect instead (the collected tests, the rendered page). Passing tests are not evidence the feature works. Use dummy credentials only, and run nothing with outward side effects (deploys, writes to shared databases, messages).
+Then **exercise** the change the way a user would reach it. For a change a user meets in a running app (a page, a flow), call the Skill tool with `acceptance-check` once the change is pushed, giving it the issue, the branch and `origin/<default>` as the base, and put its report in the PR body with its images attached. Fix each **fail** and run it again, up to two more runs. A **could not verify** is fixed the same way when the cause is in the change, and is a stop reason otherwise. **Needs criteria** is a user decision (see "Decisions"). An **unknown** is listed, not chased. Otherwise run the CLI command or call the endpoint, and for a config or docs change, observe its effect (the collected tests, the rendered page). Passing tests are not evidence the feature works. Use dummy credentials only, and run nothing with outward side effects (deploys, writes to shared databases, messages).
 
 Done when every acceptance criterion is met and exercised.
 
@@ -64,9 +64,9 @@ Done when CI is green and no hard Standards violation or Spec finding is open, o
 
 ## 5. Hand over
 
-Rewrite the PR body (call the Skill tool with `pr` if available), keeping the **PR link line** at the top: what changed and why, how you exercised it, the seams you chose, review findings you answered rather than fixed, and every other judgement call you made without asking. Once everything is pushed, remove the worktree (`--force` is fine then; it only discards ignored files such as `.venv`).
+Rewrite the PR body (call the Skill tool with `pr` if available), keeping the **PR link line** at the top: what changed and why, how you exercised it (keeping the last acceptance check's report and its images as they are), the seams you chose, review findings you answered rather than fixed, and every other judgement call you made without asking. Once everything is pushed, remove the worktree (`--force` is fine then; it only discards ignored files such as `.venv`).
 
-Mark the PR ready (`gh pr ready <pr>`) only if CI is green on the last pushed commit, no hard Standards violation, Spec finding or user decision is open, and the review ran in subagents. Otherwise leave it as a draft and stop as in "Stopping", with what is open as the reason.
+Mark the PR ready (`gh pr ready <pr>`) only if CI is green on the last pushed commit, no hard Standards violation, Spec finding or user decision is open, the last acceptance check (where step 3 ran one) has no **fail** and ended **checked**, and the review ran in subagents. Otherwise leave it as a draft and stop as in "Stopping", with what is open as the reason.
 
 Stop there. The human merges.
 

@@ -103,4 +103,5 @@ Added by the i-ai fork. These run tracker tickets through to pull requests, on L
 - **First, once per repo** → **`/onboard-repo`**. It writes the tracker config, triage labels and an optional Slack updates channel, and stands in for `/setup-matt-pocock-skills`.
 - **One ticket to a PR** → **`/issue-to-pr <id>`**. Where `/implement` builds on the current branch, it claims the ticket, opens a draft PR, runs CI and `/code-review`, and stops at a PR ready to merge. Add `autonomous` to park questions on the ticket instead of asking.
 - **Drain the queue** → **`/work-queue`**. It runs `/issue-to-pr` on every `ready-for-agent` ticket in turn, merges with `merge`, and ends with a status update.
+- **Check it in the running app** → **`/acceptance-check`**. A fresh verifier drives the app on the branch against the ticket's acceptance criteria, quoted and frozen, and reports pass, fail or unknown per criterion, with before/after screenshots for appearance. It changes no code. `/issue-to-pr` runs it as its exercise step.
 - **Where things stand** → **`/status-update`**, in chat, or to Slack with `slack`.

@@ -9,5 +9,6 @@ Skills added by the i-ai fork for running tracker tickets end to end. Not part o
 
 ## Model-invoked
 
+- **[acceptance-check](./acceptance-check/SKILL.md)**: Check a change in the running app the way a user would reach it, against the ticket's frozen acceptance criteria, with a fresh verifier and screenshot evidence. Reports only.
 - **[issue-to-pr](./issue-to-pr/SKILL.md)**: Take one ready-for-agent issue to a reviewed, CI-green pull request, asking the user only for decisions no agent can settle (`autonomous` parks them on the issue as `needs-info` instead, and a re-run resumes).
 - **[status-update](./status-update/SKILL.md)**: Report the agent queue's state, or a work-queue run, in chat or to a Slack channel.
