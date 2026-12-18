@@ -6,7 +6,7 @@ Use a browser tool that saves files and runs page scripts (Playwright MCP), or a
 
 - Number it within its criterion (1.1, 2.1) and label it above its top-left corner in two to four words ("2.1 compared with ICB"); if that would cover a label or text, just inside that corner.
 - Removed: dashed, before only. Replaced: same number both sides, before label says what it was. Added inside an element: after only. Moved: same number both sides, "moved".
-- Any other change inside the crop: grey dashed "?", and a note.
+- Any other change inside the crop: grey dashed, numbered ?1, ?2, and listed under Changes not in the criteria.
 
 **Crop** each side to full width, covering its criterion marks and the counterparts of the other side's (for an addition, its container).
 

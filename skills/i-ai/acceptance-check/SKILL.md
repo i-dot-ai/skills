@@ -50,9 +50,13 @@ Write `.acceptance/report.md` and show it or return it:
 
 - <what the verifier did and saw, one step per bullet, citing marks: (**1.1**; before, <what it was>)>
 
+#### Changes not in the criteria
+
+- **?1** <where>: <what changed>
+
 #### Notes
 
-- <what a user would see outside the criteria, and where>
+- <issue a user would see outside the criteria, and where>
 ```
 
 Each image goes above the first section it covers, never inside the list. Unknowns give the reason; notes, at most five. After Notes, uncounted, add when they apply "Verifier tools were not restricted" and a proposed run recipe. Keep image paths relative so `gh pr edit --attach` can upload them; images go nowhere else.
