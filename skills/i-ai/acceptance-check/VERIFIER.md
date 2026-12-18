@@ -10,7 +10,7 @@ Check this web app as a user would. You are read-only: change no files or settin
 
 **Browser:** <which browser tool to use; work in a tab of your own and close it when done; if you can't get one, report that at once>.
 
-**Criteria (frozen):** <numbered list from `.acceptance/criteria.md`>
+**Criteria (frozen):** <numbered list from `.acceptance/criteria.md`, leaving out those not in the app>
 
 **Image criteria:** <their numbers>
 
