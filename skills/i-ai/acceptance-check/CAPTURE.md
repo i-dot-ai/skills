@@ -4,9 +4,9 @@ Use a browser tool that saves files and runs page scripts (Playwright MCP), or a
 
 **Mark** each change for this image's criteria with `outline: 3px solid #d4351c` (no layout shift), starting from the verifier's elements and finding their base counterparts yourself:
 
-- Number it within its criterion (1.1, 2.1) and label it above its top-left corner in two to four words ("2.1 compared with ICB"); if that would cover a label or text, just inside that corner.
+- Number it within its criterion (1.1, 2.1) and label it above its top-left corner in two to four words ("2.1 compared with ICB"); if that covers text, just inside it, else the nearest clear space beside it.
 - Removed: dashed, before only. Replaced: same number both sides, before label says what it was. Added inside an element: after only. Moved: same number both sides, "moved".
-- Any other change inside the crop: grey dashed, numbered ?1, ?2, and listed under Changes not in the criteria.
+- Any other change inside the crop: grey dashed, numbered ?1, ?2 top to bottom, and listed under Changes not in the criteria.
 
 **Crop** each side to full width, covering its criterion marks and the counterparts of the other side's (for an addition, its container).
 
