@@ -8,7 +8,7 @@ Check this web app as a user would. You are read-only: change no files or settin
 
 **App:** <branch URL>, signing in as <seeded test user> if asked.
 
-**Browser:** <which browser tool to use; work in a tab of your own>.
+**Browser:** <which browser tool to use; work in a tab of your own and close it when done; if you can't get one, report that at once>.
 
 **Criteria (frozen):** <numbered list from `.acceptance/criteria.md`>
 

@@ -13,7 +13,7 @@ Quote the ticket's criteria verbatim and number them, each with its page. A crit
 
 A vague criterion gets a proposed Given / When / Then reading; a ticket with none gets proposed criteria. Interactive, ask and test the accepted wording; otherwise end with **needs criteria** (a human accepts by editing the ticket and re-running).
 
-Write `.acceptance/criteria.md`. It is now frozen.
+Write `.acceptance/criteria.md`: per criterion its number, verbatim text, page and any image URLs. It is now frozen.
 
 ## 2. Start the app
 
@@ -40,6 +40,7 @@ Write `.acceptance/report.md` and show it or return it:
 **Criteria** (<from <ticket> | not in <ticket>; proposed by the agent, agreed by <name> before the check>):
 
 1. Pass: <short name>
+2. Fail: <short name>
 
 ![<Page>, <state>: before and after](./<page>-<state>.png)
 
@@ -54,4 +55,4 @@ Write `.acceptance/report.md` and show it or return it:
 - <what a user would see outside the criteria, and where>
 ```
 
-Each image goes above the first criterion it covers. Unknowns give the reason; notes, at most five. When they apply, add "Verifier tools were not restricted" and a proposed run recipe. Keep image paths relative so `gh pr edit --attach` can upload them; images go nowhere else.
+Each image goes above the first section it covers, never inside the list. Unknowns give the reason; notes, at most five. After Notes, uncounted, add when they apply "Verifier tools were not restricted" and a proposed run recipe. Keep image paths relative so `gh pr edit --attach` can upload them; images go nowhere else.
