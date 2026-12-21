@@ -20,7 +20,7 @@ A run report always goes to chat too, so the person who ran the queue sees it.
 
 Read `docs/agents/issue-tracker.md` and `docs/agents/triage-labels.md` from the default branch. The **bold** operations are defined in the tracker file's `## Agent work` section. If they are missing, stop and tell the user to run `/onboard-repo`.
 
-**From a run report** (passed by `work-queue`): use it as given. Group the issues by outcome: merged, ready for review, parked, not taken. Give the reason the run stopped.
+**From a run report** (passed by `work-queue`): use it as given. Group the issues by outcome: merged, ready for review, parked, not taken, skipped as blocked. Give the reason the run stopped.
 
 **Standalone**: gather the queue's state, narrowed to any project or label the user names:
 
