@@ -1,0 +1,3 @@
+interface:
+  display_name: "Acceptance check"
+  short_description: "Check a change in the running app against frozen acceptance criteria, with evidence"
