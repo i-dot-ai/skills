@@ -1,12 +1,12 @@
 ---
 name: onboard-repo
-description: Set a repo up for the i-ai agent skills (Linear or GitHub tracker, triage labels, an optional Slack updates channel) and open one PR.
+description: Set a repo up for the i-ai agent skills (Linear or GitHub tracker, triage labels, an optional Slack updates channel, a run recipe for web apps) and open one PR.
 disable-model-invocation: true
 ---
 
 # Onboard a repo
 
-Sets one repo up for `issue-to-pr`, `work-queue`, `status-update` and the upstream engineering skills, then opens a single PR. Changes made outside the diff (tracker labels) are made directly and listed in the PR body. Never merge.
+Sets one repo up for `issue-to-pr`, `acceptance-check`, `work-queue`, `status-update` and the upstream engineering skills, then opens a single PR. Changes made outside the diff (tracker labels) are made directly and listed in the PR body. Never merge.
 
 This skill runs the process of `setup-matt-pocock-skills`, with i-ai defaults and the Linear template it lacks. That skill's folder is `../../engineering/setup-matt-pocock-skills/` from this skill's folder when installed as a plugin, and `setup-matt-pocock-skills/` beside this skill's folder when symlinked by `scripts/link-skills.sh`. Read its `SKILL.md` now; the steps below say which of its parts to use.
 
@@ -49,12 +49,16 @@ Follow that skill's "4. Write", with these files in place of its seed choices:
 - **`docs/agents/updates.md`**: this skill's [updates.md](./updates.md), with `<CHANNEL>` replaced by `#<channel>` or `none`.
 - **`docs/agents/run.md`** (web apps only): this skill's [run.md](./run.md). `<START>`: the commands from a clean checkout and the URL. `<SECOND_COPY>`: what to change (ports, project and container names) to run another copy beside it. `<DATA>`: the command that loads synthetic data into a given copy. `<TRAPS>`: what exploration found touching fixed resources, and what to use instead, or `None`.
 
-Add this sub-block to the end of the `## Agent skills` block:
+Add these sub-blocks to the end of the `## Agent skills` block (the second for web apps only):
 
 ```markdown
 ### Updates
 
 [Slack channel `#<channel>` for agent queue updates | No updates channel; updates are reported in chat]. See `docs/agents/updates.md`.
+
+### Run recipe
+
+How to start the app, a second copy beside it, and its test data. See `docs/agents/run.md`.
 ```
 
 Done when every placeholder is gone (`grep -n '<[A-Z_]*>' docs/agents/*.md` prints nothing) and the block names each file written.

@@ -1,6 +1,6 @@
-# Running the app
+# Run recipe
 
-What `acceptance-check` needs to run this app: it starts the branch and the base side by side, on a machine where a developer's own copy may already be running.
+Used by `acceptance-check`, which starts the branch and the base side by side, on a machine where a developer's own copy may already be running.
 
 ## Start
 

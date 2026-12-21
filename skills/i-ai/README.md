@@ -4,7 +4,7 @@ Skills added by the i-ai fork for running tracker tickets end to end. Not part o
 
 ## User-invoked
 
-- **[onboard-repo](./onboard-repo/SKILL.md)**: Set a repo up for these skills (Linear or GitHub tracker, triage labels, an optional Slack updates channel) and open one PR.
+- **[onboard-repo](./onboard-repo/SKILL.md)**: Set a repo up for these skills (Linear or GitHub tracker, triage labels, an optional Slack updates channel, a run recipe for web apps) and open one PR.
 - **[work-queue](./work-queue/SKILL.md)**: Work through a repo's ready-for-agent issues one after another via issue-to-pr, optionally merging each ready PR, then post a status update.
 
 ## Model-invoked
