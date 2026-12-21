@@ -1,6 +1,6 @@
 # Run guide
 
-Used by `acceptance-check`, which starts the branch, then the base, one at a time.
+How to run this app locally from a clean checkout, for people and agents.
 
 ## Start
 
