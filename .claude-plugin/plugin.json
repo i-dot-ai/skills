@@ -1,7 +1,7 @@
 {
   "name": "i-ai-skills",
-  "version": "1.3.2-i-ai.1",
-  "description": "Matt Pocock's engineering skills, as forked by i-ai, plus skills for running Linear or GitHub tickets end to end (issue-to-pr, work-queue, onboard-repo, status-update).",
+  "version": "1.3.2-i-ai.2",
+  "description": "Matt Pocock's engineering skills, as forked by i-ai, plus skills for running Linear or GitHub tickets end to end (issue-to-pr, acceptance-check, work-queue, onboard-repo, status-update).",
   "author": {
     "name": "i-ai",
     "url": "https://github.com/i-dot-ai"
@@ -47,6 +47,7 @@
     "./skills/productivity/wait-what",
     "./skills/productivity/writing-for-agents",
     "./skills/i-ai/issue-to-pr",
+    "./skills/i-ai/acceptance-check",
     "./skills/i-ai/work-queue",
     "./skills/i-ai/onboard-repo",
     "./skills/i-ai/status-update"
