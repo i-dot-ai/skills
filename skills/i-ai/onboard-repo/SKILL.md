@@ -47,7 +47,7 @@ Follow that skill's "4. Write", with these files in place of its seed choices:
   - **GitHub**: that skill's `issue-tracker-github.md`, with "PRs as a request surface" left at **no**, then this skill's [agent-work-github.md](./agent-work-github.md) appended after its "When a skill says" sections.
 - **`docs/agents/triage-labels.md`** and **`docs/agents/domain.md`**: that skill's seeds, defaults and single-context.
 - **`docs/agents/updates.md`**: this skill's [updates.md](./updates.md), with `<CHANNEL>` replaced by `#<channel>` or `none`.
-- **`docs/agents/run.md`** (web apps only): this skill's [run.md](./run.md). `<START>`: the commands from a clean checkout and the URL. `<SECOND_COPY>`: what to change (ports, project and container names) to run another copy beside it. `<DATA>`: the command that loads synthetic data into a given copy. `<TRAPS>`: what exploration found touching fixed resources, and what to use instead, or `None`.
+- **`docs/agents/run.md`** (web apps only): this skill's [run.md](./run.md). `<START>`: the commands from a clean checkout and the URL. `<DATA>`: the command that loads synthetic data. `<TRAPS>`: what exploration found touching fixed resources, and what to use instead, or `None`.
 
 Add these sub-blocks to the end of the `## Agent skills` block (the second for web apps only):
 
@@ -58,7 +58,7 @@ Add these sub-blocks to the end of the `## Agent skills` block (the second for w
 
 ### Run guide
 
-How to start the app, a second copy beside it, and its test data. See `docs/agents/run.md`.
+How to start the app and load its test data. See `docs/agents/run.md`.
 ```
 
 Done when every placeholder is gone (`grep -n '<[A-Z_]*>' docs/agents/*.md` prints nothing) and the block names each file written.

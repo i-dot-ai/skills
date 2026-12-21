@@ -1,14 +1,10 @@
 # Run guide
 
-Used by `acceptance-check`, which starts the branch and the base side by side, on a machine where a developer's own copy may already be running.
+Used by `acceptance-check`, which starts the branch, then the base, one at a time.
 
 ## Start
 
 <START>
-
-## A second copy
-
-<SECOND_COPY>
 
 ## Test data
 

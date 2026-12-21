@@ -17,9 +17,9 @@ Write `.acceptance/criteria.md`: per criterion its number, verbatim text, page a
 
 ## 2. Start the app
 
-Follow the run guide, `docs/agents/run.md` from the branch, else the default branch; with none, end with **needs a run guide** (`/onboard-repo` writes one). Start the branch, and for image criteria the base, each in its own `git worktree` as it says, and leave any stack you didn't start alone. If the run must depart from the run guide (a loader down for a reason outside the change), use the same synthetic data on both sides and say how in one line after Notes.
+Follow the run guide, `docs/agents/run.md` from the branch, else the default branch; with none, end with **needs a run guide** (`/onboard-repo` writes one). Run one copy at a time from its own `git worktree`: the branch now, the base in step 4, with the same test data. If a stack you didn't start holds the ports, leave it: ask its owner if interactive, else end with **could not verify**. If the run must depart from the run guide (a loader down for a reason outside the change), say how in one line after Notes.
 
-If either app's first criterion page fails to load cleanly, end with **could not verify**.
+If the branch's first criterion page fails to load cleanly, end with **could not verify**.
 
 ## 3. Verify
 
@@ -27,7 +27,7 @@ Dispatch a subagent, started with a fresh context window, whose whole prompt is 
 
 ## 4. Capture
 
-For each image state, follow [CAPTURE.md](CAPTURE.md). The verifier sees only the branch: make any comparison with the base yourself, marked "compared by the checker".
+For each image state, follow [CAPTURE.md](CAPTURE.md), the branch side first, then the base's. The verifier sees only the branch: make any base comparison yourself, marked "compared by the checker".
 
 ## 5. Report
 
