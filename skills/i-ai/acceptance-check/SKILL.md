@@ -3,7 +3,7 @@ name: acceptance-check
 description: Check a change in the running app the way a user would reach it, against the ticket's frozen acceptance criteria, with a fresh verifier and screenshot evidence. Use when the user asks to check, verify or acceptance-test a branch or ticket in the app, or when issue-to-pr reaches its exercise step.
 ---
 
-Check the branch in the running web app against the acceptance criteria, and **report**; change no code. Scope: what a user can see or do in the browser, and the app's own URLs (API routes). Every run ends **checked**, **needs criteria**, **needs a recipe** or **could not verify**.
+Check the branch in the running web app against the acceptance criteria, and **report**; change no code. Scope: what a user can see or do in the browser, and the app's own URLs (API routes). Every run ends **checked**, **needs criteria**, **needs a run guide** or **could not verify**.
 
 **Inputs:** a ticket or spec, the branch, the base (default `origin/<default>`). Evidence goes in `.acceptance/`, listed in `$(git rev-parse --git-common-dir)/info/exclude`.
 
@@ -17,7 +17,7 @@ Write `.acceptance/criteria.md`: per criterion its number, verbatim text, page a
 
 ## 2. Start the app
 
-Follow the run recipe, `docs/agents/run.md` from the branch, else the default branch; with none, end with **needs a recipe** (`/onboard-repo` writes one). Start the branch, and for image criteria the base, each in its own `git worktree` as it says, and leave any stack you didn't start alone. If the run must depart from the recipe (a loader down for a reason outside the change), use the same synthetic data on both sides and say how in one line after Notes.
+Follow the run guide, `docs/agents/run.md` from the branch, else the default branch; with none, end with **needs a run guide** (`/onboard-repo` writes one). Start the branch, and for image criteria the base, each in its own `git worktree` as it says, and leave any stack you didn't start alone. If the run must depart from the run guide (a loader down for a reason outside the change), use the same synthetic data on both sides and say how in one line after Notes.
 
 If either app's first criterion page fails to load cleanly, end with **could not verify**.
 

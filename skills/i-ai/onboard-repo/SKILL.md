@@ -1,6 +1,6 @@
 ---
 name: onboard-repo
-description: Set a repo up for the i-ai agent skills (Linear or GitHub tracker, triage labels, an optional Slack updates channel, a run recipe for web apps) and open one PR.
+description: Set a repo up for the i-ai agent skills (Linear or GitHub tracker, triage labels, an optional Slack updates channel, a run guide for web apps) and open one PR.
 disable-model-invocation: true
 ---
 
@@ -56,7 +56,7 @@ Add these sub-blocks to the end of the `## Agent skills` block (the second for w
 
 [Slack channel `#<channel>` for agent queue updates | No updates channel; updates are reported in chat]. See `docs/agents/updates.md`.
 
-### Run recipe
+### Run guide
 
 How to start the app, a second copy beside it, and its test data. See `docs/agents/run.md`.
 ```

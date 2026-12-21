@@ -1,4 +1,4 @@
-# Run recipe
+# Run guide
 
 Used by `acceptance-check`, which starts the branch and the base side by side, on a machine where a developer's own copy may already be running.
 
