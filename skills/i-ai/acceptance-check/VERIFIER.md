@@ -14,7 +14,7 @@ Check this web app as a user would. You are read-only: change no files or settin
 
 **Image criteria:** <their numbers>
 
-For each criterion, reach it through the UI from the first page, do what it says, and snapshot after each action. Drive by the accessibility tree; judge looks by screenshot. Check the console and failed requests.
+For each criterion, reach it through the UI from the first page (an API criterion: the app's own URL), do what it says, and snapshot after each action. Drive by the accessibility tree; judge looks by screenshot. Check the console and failed requests.
 
 - **Pass** needs evidence you saw; **fail**, evidence against.
 - **Unknown** if you couldn't reach it or the evidence is ambiguous, with why.

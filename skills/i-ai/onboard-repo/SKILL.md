@@ -19,6 +19,7 @@ Read before changing anything:
 - Whether `worktrees/` is in `.gitignore`.
 - The Linear MCP: `whoami`, then `get_user` with `me` for the teams the user belongs to. If the tools are missing, note it; a Linear tracker then needs the Linear plugin installed (`/plugin install linear@claude-plugins-official`) before step 4.
 - The Slack MCP: whether its tools are available.
+- If the repo has a web app: how it starts (README, compose files, scripts), what loads synthetic data, and anything those touch whatever copy they run for (a fixed container, port or database).
 
 ## 2. Ask
 
@@ -31,7 +32,7 @@ One question at a time, recommended answer first, each skipped when exploration 
 
 Triage labels are the five defaults and domain docs are single-context; write both without asking.
 
-Then show the drafts that skill's "3. Confirm and edit" lists, plus `docs/agents/updates.md`, and wait for the user's go-ahead.
+Then show the drafts that skill's "3. Confirm and edit" lists, plus `docs/agents/updates.md` and `docs/agents/run.md`, and wait for the user's go-ahead.
 
 ## 3. Work in a worktree
 
@@ -46,6 +47,7 @@ Follow that skill's "4. Write", with these files in place of its seed choices:
   - **GitHub**: that skill's `issue-tracker-github.md`, with "PRs as a request surface" left at **no**, then this skill's [agent-work-github.md](./agent-work-github.md) appended after its "When a skill says" sections.
 - **`docs/agents/triage-labels.md`** and **`docs/agents/domain.md`**: that skill's seeds, defaults and single-context.
 - **`docs/agents/updates.md`**: this skill's [updates.md](./updates.md), with `<CHANNEL>` replaced by `#<channel>` or `none`.
+- **`docs/agents/run.md`** (web apps only): this skill's [run.md](./run.md). `<START>`: the commands from a clean checkout and the URL. `<SECOND_COPY>`: what to change (ports, project and container names) to run another copy beside it. `<DATA>`: the command that loads synthetic data into a given copy. `<TRAPS>`: what exploration found touching fixed resources, and what to use instead, or `None`.
 
 Add this sub-block to the end of the `## Agent skills` block:
 
